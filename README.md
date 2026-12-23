@@ -2,7 +2,7 @@
 
 <img src="public/logo.ico" alt="Logo NAVIGA" width="120" />
 
-# 🧭 NAVIGA — Navigasi Gadai
+# NAVIGA — Navigasi Gadai
 
 ### Prototipe Pengolahan Laporan, Notifikasi, dan Alur Kerja Multiunit
 
